@@ -6,11 +6,6 @@ function keyboard(page: Page) {
   return page.getByRole("group", { name: "Klawiatura" });
 }
 
-/** The keyboard's own scroller. */
-function scroller(page: Page) {
-  return keyboard(page).locator("> div").first();
-}
-
 /** The narrowest white key, in CSS pixels. */
 function narrowestWhiteKey(page: Page) {
   return keyboard(page)
@@ -22,7 +17,7 @@ function narrowestWhiteKey(page: Page) {
 
 /** The keyboard spans the viewport, and the page itself doesn't scroll. */
 async function expectEdgeToEdge(page: Page) {
-  const box = (await scroller(page).boundingBox())!;
+  const box = (await keyboard(page).boundingBox())!;
   expect(box.x).toBe(0);
   expect(box.width).toBe(page.viewportSize()!.width);
   expect(
