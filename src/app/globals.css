@@ -80,6 +80,13 @@
     color: white;
   }
 
+  /* The scale search's picked keys. */
+  .piano-key[data-role="selected"],
+  .piano-key[data-black][data-role="selected"] {
+    background: var(--key-root);
+    color: white;
+  }
+
   .piano-key:active {
     filter: brightness(0.85);
   }

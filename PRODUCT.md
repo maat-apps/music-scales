@@ -39,6 +39,12 @@ landscape.
   Pentatonics and blues explain why they have none.
 - **Polish notation** (Settings): H for B, B for B♭ — everywhere notes are
   named.
+- **Find a scale** (the magnifier in the header, its own screen): tap keys
+  to pick notes (a note counts in every octave, lit in the accent colour;
+  tap again to drop it) and every root and scale holding all of them is
+  listed below, major first, the picked notes bold. Tapping a result opens
+  that scale on the main screen; coming back keeps the picks until the app
+  is relaunched.
 - **Keep the screen on**: a phone button in the header, beside settings
   (Screen Wake Lock), filled while on, each tap saying in a short note
   what it did ("Ekran nie zgaśnie" / "Ekran może zgasnąć"); taken again on returning to the app, and absent where

@@ -82,5 +82,12 @@
   "eraseDataWarningTitle": "This will erase your data",
   "eraseDataWarningDescription": "Your data is encrypted and can only be read with a working fingerprint unlock. Since that isn't available right now, turning off the lock permanently erases it — there is no way to recover it afterwards.",
   "eraseDataConfirm": "Erase and continue",
-  "eraseDataCancel": "Cancel"
+  "eraseDataCancel": "Cancel",
+  "findScale": "Find a scale",
+  "back": "Back",
+  "searchHint": "Pick keys to see the scales that contain those notes.",
+  "pickedNotes": "Picked notes: {notes}",
+  "clear": "Clear",
+  "scalesFound": "Matching scales: {count}",
+  "noScalesFound": "No scale contains all of these notes."
 }

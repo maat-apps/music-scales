@@ -13,7 +13,7 @@ import { midiOf, noteName, PITCH_CLASS_COUNT } from "../../lib/music/notes";
 import { scaleById, SCALES, spellScale } from "../../lib/music/scales";
 import { synth } from "../../lib/synth";
 
-import { SCALE_LABELS } from "./scale-labels";
+import { SCALE_LABELS } from "../../components/scale-labels";
 import { WheelPicker } from "./wheel-picker";
 
 const ROOTS = Array.from({ length: PITCH_CLASS_COUNT }, (_, pc) => pc);

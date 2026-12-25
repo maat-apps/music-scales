@@ -1,4 +1,4 @@
-import type { ScaleId } from "../../lib/music/scales";
+import type { ScaleId } from "../lib/music/scales";
 
 /** Each scale's name in the catalogs. */
 export const SCALE_LABELS = {

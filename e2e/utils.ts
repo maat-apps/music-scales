@@ -47,7 +47,7 @@ export async function choose(page: Page, label: string, option: string) {
 /** The keyboard's keys of a role, by their data-role attribute. */
 export function keysWithRole(page: Page, role: "root" | "scale" | "none") {
   return page
-    .getByRole("region", { name: "Klawiatura" })
+    .getByRole("group", { name: "Klawiatura" })
     .locator(`button[data-role="${role}"]`);
 }
 
