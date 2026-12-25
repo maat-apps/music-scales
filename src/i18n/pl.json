@@ -82,5 +82,12 @@
   "eraseDataWarningTitle": "To usunie Twoje dane",
   "eraseDataWarningDescription": "Twoje dane są zaszyfrowane i można je odczytać tylko działającym odblokowaniem odciskiem palca. Skoro nie jest teraz dostępne, wyłączenie blokady trwale je usunie — nie da się ich potem odzyskać.",
   "eraseDataConfirm": "Usuń i kontynuuj",
-  "eraseDataCancel": "Anuluj"
+  "eraseDataCancel": "Anuluj",
+  "findScale": "Szukaj skali",
+  "back": "Wstecz",
+  "searchHint": "Wybierz klawisze, a pokażą się skale, które zawierają te dźwięki.",
+  "pickedNotes": "Wybrane dźwięki: {notes}",
+  "clear": "Wyczyść",
+  "scalesFound": "Pasujące skale: {count}",
+  "noScalesFound": "Żadna skala nie zawiera wszystkich tych dźwięków."
 }

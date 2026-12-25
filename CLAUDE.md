@@ -65,8 +65,8 @@ scope are in [`PRODUCT.md`](./PRODUCT.md).
   IndexedDB): `practice` (root, scale), `keyboard` (octaves,
   startOctave), `notation`, plus the lock and install state; every stored
   field is validated on load and falls back on its own.
-- **Screen**: one view, `views/home/` — summary, `piano-keyboard.tsx`
-  (keys styled by `globals.css`'s `.piano-key`: the key colours are this
+- **Screens**: `views/home/` — summary, `piano-keyboard.tsx`
+  (over `components/piano-keys.tsx`, shared with the search; keys styled by `globals.css`'s `.piano-key`: the key colours are this
   app's own, on top of the shared theme; white keys ≥ 56px, the keyboard
   bleeding through the `--gutter-*` side padding), `chord-list.tsx` (triads, then seventh chords, each a card with a row per
   `chordVoicings` inversion, pictured by `chord-keys.tsx`); the wake-lock
@@ -77,6 +77,10 @@ scope are in [`PRODUCT.md`](./PRODUCT.md).
   is a drawer (`@maat-apps/ui/settings-sections`' `SettingsDrawer`):
   `views/settings/settings-panel.tsx` puts Scales' notation and keyboard
   sections before ui's Language, Security and App sections.
+- **Scale search** (`/search`, `views/search/`): `lib/music/find-scales.ts`
+  matches picked pitch classes against all roots × scales. The picks live
+  in `app/router.tsx`, so they survive opening a result; keys toggle on
+  click (not `pointerdown`), so swiping the keyboard picks nothing.
 - **i18n.** `src/i18n/pl.json` and `en.json`, Polish the fallback; `t()`
   only accepts keys present in both (a unit test checks they match).
 - **E2E** runs in Polish (`locale: "pl-PL"` in `playwright.config.ts`).

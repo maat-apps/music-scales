@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { choose, closeSettings, goHome, openSettings } from "./utils";
 
 function keyboard(page: Page) {
-  return page.getByRole("region", { name: "Klawiatura" });
+  return page.getByRole("group", { name: "Klawiatura" });
 }
 
 /** The keyboard's own scroller. */

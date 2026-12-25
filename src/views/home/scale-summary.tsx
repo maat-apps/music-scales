@@ -6,7 +6,7 @@ import {
 } from "../../lib/music/notes";
 import { degreeLabel, scaleSteps, type Scale } from "../../lib/music/scales";
 
-import { SCALE_LABELS } from "./scale-labels";
+import { SCALE_LABELS } from "../../components/scale-labels";
 
 /** Whole tones: a semitone is ½, a minor third (blues) 1½. */
 const STEP_LABELS: Record<number, string> = { 1: "½", 2: "1", 3: "1½" };
